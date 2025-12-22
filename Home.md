@@ -6,3 +6,4 @@
 
 [Scénarios d’utilisation.pdf](https://github.com/user-attachments/files/24286616/Scenarios.d.utilisation.pdf)
 
+[Modèles de tâches.pdf](https://github.com/user-attachments/files/24287325/Modeles.de.taches.pdf)
